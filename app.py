@@ -21,7 +21,7 @@ torch.set_num_threads(1)
 import streamlit as st
 from transformers import pipeline
 
-MODEL_DIR = "results/run3/best_model"
+MODEL_DIR = "jaebeombag638/korean-legal-ner-model"
 
 TAG_COLOR = {"PER": "#ffd166", "LOC": "#06d6a0", "ORG": "#a0c4ff"}
 TAG_LABEL_KO = {"PER": "인명", "LOC": "주소", "ORG": "기관명"}
